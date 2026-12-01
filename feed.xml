@@ -6,12 +6,69 @@
     <atom:link href="https://koooobeeee.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:53:52 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:02:50 +0800</lastBuildDate>
     <itunes:author>Xuancaor</itunes:author>
     <itunes:summary>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>大老王真知｜中国与民主的探讨｜谈谈中国与民主｜KK园区大叔来信｜</title>
+      <guid isPermaLink="false">kPrXkA_KmN0</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:06 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=kPrXkA_KmN0</link>
+      <description>完整原声（未摘要、未剪辑）。来源：大老王真知 https://www.youtube.com/watch?v=kPrXkA_KmN0
+授权范围：用户自用。
+
+揭秘时政、历史、金融、奇闻丨让您哈哈一笑放松的同时，轻松获取酒桌谈资
+——————————————————————————————————————————
+●关于大老王
+・王吉舟，生于大院子弟，颐和资本创始人，资本运作专家，帮助百家企业成功A股上市。
+・2011年移民加拿大，现居温哥华，开启退休生活。
+#老王来了 #中国 #民主</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/kPrXkA_KmN0.mp3" length="24077132" type="audio/mpeg"/>
+      <itunes:duration>00:19:33</itunes:duration>
+      <itunes:author>大老王真知</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>大老王真知｜台北市长选举与台湾民主分析｜聊聊台北市长选举｜台湾民主为何令人刮目相看？｜</title>
+      <guid isPermaLink="false">bQuprlL7o7w</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:07 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=bQuprlL7o7w</link>
+      <description>完整原声（未摘要、未剪辑）。来源：大老王真知 https://www.youtube.com/watch?v=bQuprlL7o7w
+授权范围：用户自用。
+
+https://www.youtube.com/watch?v=oj8_prUc4oI
+揭秘时政、历史、金融、奇闻丨让您哈哈一笑放松的同时，轻松获取酒桌谈资
+——————————————————————————————————————————
+●关于大老王
+・王吉舟，生于大院子弟，颐和资本创始人，资本运作专家，帮助百家企业成功A股上市。
+・2011年移民加拿大，现居温哥华，开启退休生活。
+#老王来了 #台湾 #沈伯洋 #蒋万安</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/bQuprlL7o7w.mp3" length="23182508" type="audio/mpeg"/>
+      <itunes:duration>00:18:32</itunes:duration>
+      <itunes:author>大老王真知</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>老王来了｜清亡后亲王的密折与延续｜老王讲历史：给远亲王的一封密折｜清亡后成功延续40年宗门的亲王｜成为老王来了的会员</title>
+      <guid isPermaLink="false">0AoAyQQYMBg</guid>
+      <pubDate>Tue, 01 Dec 2026 07:32:53 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=0AoAyQQYMBg</link>
+      <description>完整原声（未摘要、未剪辑）。来源：老王来了 https://www.youtube.com/watch?v=0AoAyQQYMBg
+授权范围：用户自用。
+
+成为此频道的会员即可获享以下福利：
+https://www.youtube.com/channel/UCH6R98176UDNwAR9LfkKUKA/join</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/0AoAyQQYMBg.mp3" length="134181548" type="audio/mpeg"/>
+      <itunes:duration>01:57:00</itunes:duration>
+      <itunes:author>老王来了</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>鲁社长直播简报｜中国经济面临双重癌症挑战｜鲁社长：双重癌症爆发！印钞机冒烟为何救不了经济？体制内“保六争八”，普通人如何逆天改命？｜人口雪崩向上传导！｜家族里必须有一个明白人｜日本是移民的保底选项｜通缩｜中国经济｜考公｜移民 ｜</title>
       <guid isPermaLink="false">Vmz1wW_aP5k</guid>
