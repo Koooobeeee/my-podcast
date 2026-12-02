@@ -6,7 +6,7 @@
     <atom:link href="https://koooobeeee.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:02:30 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:56:34 +0800</lastBuildDate>
     <itunes:author>Xuancaor</itunes:author>
     <itunes:summary>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -183,6 +183,56 @@ https://www.youtube.com/@zrzjpl
       <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/eNysJWIyrM4.mp3" length="30967388" type="audio/mpeg"/>
       <itunes:duration>00:21:20</itunes:duration>
       <itunes:author>老梁</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>政经鲁社长｜黄乐与黄仁勋的关系揭秘｜黄乐背后还有哪些男人？黄乐和黄仁勋是如何建立关系的？她真的是间谍吗？康伟的背后还有谁？世纪华通王佶如何抢夺盛大游戏？太子集团在芯片转运中扮演什么角色？｜沈国军｜马云｜康伟｜王佶｜陈志｜胡小伟｜</title>
+      <guid isPermaLink="false">5jJEs3LwYbc</guid>
+      <pubDate>Tue, 01 Dec 2026 17:18:55 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=5jJEs3LwYbc</link>
+      <description>完整原声（未摘要、未剪辑）。来源：政经鲁社长 https://www.youtube.com/watch?v=5jJEs3LwYbc
+授权范围：用户自用。
+
+---------------------------------------------------------------
+以下是跟鲁社长频道相关的各种链接：
+
+1.本频道会员的福利、加入会员和支付方式的指导视频：   • 为什么要加入鲁社长的会员？本频道创始会员和核心会员的福利；人在境内、没有国际信用卡的...  
+2.加入电报群的办法：请在加入会员七天后，联系telegram上添加会员验证机器人：@ZJPLVerifyBot，并按照提示操作。如果多次联系不上，请联系小助手电报@zrzjpls
+3.加入本频道会员链接：   / @zrzjpl  
+4.身在中国大陆没有海外支付方式的朋友，可订阅Patreon,享受跟油管会员一样的权利，具体链接：    / zrzjpl  
+5.付费提问平台：  / zrzjpl--商品栏  
+6.投稿信箱（咨询勿扰）：zrzjpl@gmail.com
+7.推特（x平台）：政经鲁社长 @xzzzjpl
+8.代充小助手电报：@dcxzs
+-----------------------------------------------------------------
+
+
+2026年10月底，纽约时报报道了黄仁勋和黄乐的亲密关系，并且指出黄乐受中国国家安全部招募从事间谍活动。
+
+这篇报道让黄仁勋面临前所未有的压力，也让黄乐站到了全世界的聚光灯下。
+让人们惊讶的是，她掌控的Megaspeed公司，在一年多的时间内就为中国企业安排了价值接近120亿美元的英伟达高端芯片订单。
+这家公司的总资产，也从3000多万美元增长到近30亿美元，一年之内暴增了九十多倍。
+那么，究竟是什么样的魔力，让这家公司能实现这么快速的增长？
+黄乐的背后，一定有一个团队，能够凑齐这个模式的所有拼图。
+
+今天，我们就来聊聊黄小姐的故事，扒一扒除了黄仁勋和她的丈夫，她的背后还有哪些男人。
+
+
+02:15 黄小姐的前尘往事
+05:57 改变黄乐命运的男人
+08:36 康伟的背后还有谁？
+12:10 关键人--世纪华通
+15:31 抢夺盛大游戏
+21:01 携手腾讯
+22:09 王佶的老大哥
+26:19 转运网络--太子集团
+30:27 黄乐的商业拼图
+
+#黄乐#黄仁勋#邓文迪#田朴珺#傅晓田#萧芳芳#张正甫#庄心一#康伟#顾国平#布兰奇#丁明山#章子怡#王健林#王佶#陈天桥#郭柏春#王苗通#易会满#沈国军#马云#虞锋#王岐山#姚庆#贾庆林#李伯潭#刘云山#刘乐飞#李强#鲁冠球#陈志#胡小伟#王小洪#刘延东</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/5jJEs3LwYbc.mp3" length="40770092" type="audio/mpeg"/>
+      <itunes:duration>00:34:07</itunes:duration>
+      <itunes:author>政经鲁社长</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
