@@ -6,12 +6,25 @@
     <atom:link href="https://koooobeeee.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:55:10 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:52:19 +0800</lastBuildDate>
     <itunes:author>Xuancaor</itunes:author>
     <itunes:summary>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>老王来了｜感谢教友们的奉献与支持｜感谢教友们的无私奉献！具体情况请与大镖客联系！</title>
+      <guid isPermaLink="false">ODZnfsvxwY8</guid>
+      <pubDate>Fri, 04 Dec 2026 02:27:34 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=ODZnfsvxwY8</link>
+      <description>完整原声（未摘要、未剪辑）。来源：老王来了 https://www.youtube.com/watch?v=ODZnfsvxwY8
+授权范围：用户自用。</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/ODZnfsvxwY8.mp3" length="1547060" type="audio/mpeg"/>
+      <itunes:duration>00:01:01</itunes:duration>
+      <itunes:author>老王来了</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>鲁社长直播简报｜陈吉宁落马内幕与政治斗争分析｜鲁社长：陈吉宁最该接张国清的位置？错位之叹与落马内幕｜何立峰一股独大，看懂胡春华保命智慧｜换届前半年进入“乱纪元”｜中国政治的第一课：向上管理｜习近平｜陈希｜李强｜张国清</title>
       <guid isPermaLink="false">SODvds6Oenc</guid>
