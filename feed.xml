@@ -6,12 +6,30 @@
     <atom:link href="https://koooobeeee.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:02:56 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:57:42 +0800</lastBuildDate>
     <itunes:author>Xuancaor</itunes:author>
     <itunes:summary>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>老梁｜八大胡同与妓女消亡史｜八大胡同消亡史：妓女 一门古老的职业</title>
+      <guid isPermaLink="false">dTrOasWzu5E</guid>
+      <pubDate>Sun, 06 Dec 2026 17:30:11 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=dTrOasWzu5E</link>
+      <description>完整原声（未摘要、未剪辑）。来源：老梁 https://www.youtube.com/watch?v=dTrOasWzu5E
+授权范围：用户自用。
+
+本期借古龍「最古老職業是殺手與妓女」一語切入，從管仲設「女閭」始，梳理中國妓院上供管仲、下供梁紅玉的荒誕脈絡——連「俠女出風塵」的梁紅玉，也原是官妓出身被韓世忠贖身。清代嘉慶禁內城開妓院，八大胡同遂成風月中心：頭等「小班」賣藝不賣身，是楊度、康有為密謀的「裴多菲俱樂部」；二等「茶室」才賣身，小鳳仙屬此等，蔡鍔藉她作掩護出逃討袁；三四等方是「窯子」。
+  在1949年11月21日那場行動。毛澤東因目睹老鴇毒打十四五歲幼妓震怒，令羅瑞卿清除北平妓院。彼時全城特務16000餘人、公安僅1267人，雙清別墅臥室內甚至搜出炸彈——抓特務與封妓院因「妓院藏特務」而合流。羅瑞卿押後半年，不是懈怠：登記在冊公娼每259人即有一人，九成身染梅毒淋病，需一萬三千針盤尼西林，折合兩萬斤小米，而前方傷員正等藥救命。這恰如李光地所言「平台若不撫台，不如不平」——剷除容易，活人難安。
+  最終以調虎離山六小時封224家、控1286人，靠「還財物—訴苦會—看《日出》—槍斃惡霸—治病」五招攻心。三十年後死灰復燃，老梁落點仍清醒：慾望可以解釋它，卻不能為它正名；煙花柳巷是交易場所，從沒人真心疼你。
+成为此频道的会员即可获享以下福利：https://www.youtube.com/channel/UCr_F4Y9iboUKlg_ZPm4jkVQ/join</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/dTrOasWzu5E.mp3" length="59153996" type="audio/mpeg"/>
+      <itunes:duration>00:46:04</itunes:duration>
+      <itunes:author>老梁</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>鲁社长直播简报｜习近平执政风格与中朝关系分析｜鲁社长：揭秘习近平执政风格的真实来源｜中朝急速靠拢暴露顶层路线，战略失误逼出日本防务正常化？｜A股还值得投资吗，公办教师未来会失业吗？｜普京｜特朗普｜高市早苗｜文在寅｜邓小平｜习仲勋</title>
       <guid isPermaLink="false">lJRHwDsBjLE</guid>
