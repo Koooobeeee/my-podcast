@@ -6,12 +6,30 @@
     <atom:link href="https://koooobeeee.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:02:20 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:32:15 +0800</lastBuildDate>
     <itunes:author>Xuancaor</itunes:author>
     <itunes:summary>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>老梁｜左宗棠 中国最牛师爷｜左宗棠 中国最牛师爷</title>
+      <guid isPermaLink="false">IU9LufYeiKk</guid>
+      <pubDate>Tue, 08 Dec 2026 22:18:05 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=IU9LufYeiKk</link>
+      <description>完整原声（未摘要、未剪辑）。来源：老梁 https://www.youtube.com/watch?v=IU9LufYeiKk
+授权范围：用户自用。
+
+左宗棠三十九岁入幕为师爷，四十九岁方授浙江巡抚，四年间跃居与曾国藩比肩的中兴名臣——这是中国封建史上几无先例的破格。可他真正的底色，是九次会试不第、倒插门周家的落魄书生；是敢对正二品总兵樊燮骂一声&quot;滚出去&quot;的豪横幕客。樊燮受辱返乡，刻字于祠堂，终教出两榜进士之子，一场羞辱，竟闭环成一段励志。
+  师爷无编制、不入行政序列，却因靠近权力而权重惊人；今日的秘书有编制、在体制内，本质同样是&quot;二号首长&quot;。从林则徐与左宗棠夜论&quot;大清之大患在俄罗斯&quot;，到八十年代&quot;四海翻腾腾腾腾&quot;的笑话，再到贪官落马必牵出秘书——权力从不写在头衔里，而写在谁离决策最近。
+  天地为炉，造化为工。师爷也罢，秘书也罢，终究只是炉中翻飞的铜，推动规则，也被规则吞噬。所谓历史，从来都是当下史。 
+成为此频道的会员即可获享以下福利：https://www.youtube.com/channel/UCr_F4Y9iboUKlg_ZPm4jkVQ/join</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/IU9LufYeiKk.mp3" length="42118268" type="audio/mpeg"/>
+      <itunes:duration>00:27:53</itunes:duration>
+      <itunes:author>老梁</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>鲁社长直播简报｜高层提拔与秘书命运解析｜鲁社长：胡海峰为何提拔这么慢？｜习近平与薄熙来的秘书往事｜钟绍军和丁薛祥：两种秘书，两种命运｜高层私下怎么联络｜中国30年大通缩！｜曾庆红｜令计划｜丁薛祥｜苗华｜袁家军｜陈刚</title>
       <guid isPermaLink="false">pseak7R73_g</guid>
