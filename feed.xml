@@ -6,12 +6,30 @@
     <atom:link href="https://koooobeeee.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:21:20 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:37:20 +0800</lastBuildDate>
     <itunes:author>Xuancaor</itunes:author>
     <itunes:summary>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>老梁｜帝师翁同龢 大清第一财神爷｜帝师翁同龢 大清第一财神爷</title>
+      <guid isPermaLink="false">FKtItxutfuY</guid>
+      <pubDate>Thu, 10 Dec 2026 07:05:43 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=FKtItxutfuY</link>
+      <description>完整原声（未摘要、未剪辑）。来源：老梁 https://www.youtube.com/watch?v=FKtItxutfuY
+授权范围：用户自用。
+
+提起晚清重臣，人们先想到曾国藩、李鸿章、左宗棠、张之洞——那是靠湘军淮军起家的“疆臣”。翁同龢不同，他是终其一生没离开过朝廷的“廷臣”：两朝帝师，咸丰六年状元，军机大臣，总理衙门大臣，掌大清财政多年，人称“第一财神爷”。他对近代史的影响，不比那四位差。
+  可历史课本给他的，却是“败坏北洋水师”“贻误戊戌变法”的评语。这背后藏着一套叙事逻辑：大清腐败无能，总得有人担责；后来的革命要成立，先得有“三座大山”压着。于是重臣们成了历史的替罪羊。那副“宰相合肥天下瘦，司农常熟世间荒”的对联骂得痛快，可翁同龢一生清廉、严于律己，罪名大半是后人强加的。
+  看翁同龢，其实是看我们如何消费历史——把复杂的人压扁成符号，给宏大叙事当注脚。
+成为此频道的会员即可获享以下福利：https://www.youtube.com/channel/UCr_F4Y9iboUKlg_ZPm4jkVQ/join</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/FKtItxutfuY.mp3" length="51042044" type="audio/mpeg"/>
+      <itunes:duration>00:39:35</itunes:duration>
+      <itunes:author>老梁</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>政经鲁社长｜习近平为什么选择张国清担任上海市｜习近平为什么选择张国清担任上海市委书记？张国清如何建立起与习近平的信任关系；黄奇帆究竟为何落马；张国清会如何施政，对上海会有什么影响；为什么说张更成熟：张国清在辽宁vs陆昊在黑龙江；</title>
       <guid isPermaLink="false">iGbWRr-YOJ4</guid>
