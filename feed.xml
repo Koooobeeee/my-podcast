@@ -6,12 +6,32 @@
     <atom:link href="https://koooobeeee.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:17:56 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:02:48 +0800</lastBuildDate>
     <itunes:author>Xuancaor</itunes:author>
     <itunes:summary>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>大老王真知｜解读推背图第四十三象｜解析《推背图》第43象｜预言真的关系国运？｜</title>
+      <guid isPermaLink="false">A5ycOqWkeug</guid>
+      <pubDate>Sat, 19 Dec 2026 23:09:41 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=A5ycOqWkeug</link>
+      <description>完整原声（未摘要、未剪辑）。来源：大老王真知 https://www.youtube.com/watch?v=A5ycOqWkeug
+授权范围：用户自用。
+
+揭秘时政、历史、金融、奇闻丨让您哈哈一笑放松的同时，轻松获取酒桌谈资
+——————————————————————————————————————————
+●关于大老王
+・王吉舟，生于大院子弟，颐和资本创始人，资本运作专家，帮助百家企业成功A股上市。
+・2011年移民加拿大，现居温哥华，开启退休生活。
+#老王来了 #推背图 #中国</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/A5ycOqWkeug.mp3" length="30429164" type="audio/mpeg"/>
+      <itunes:duration>00:24:40</itunes:duration>
+      <itunes:author>大老王真知</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>鲁社长直播简报｜权贵世袭与官场人事讨论｜鲁社长：打破中国权贵“世袭”的只有这三件事！｜施一公、颜宁会遭牵连吗？｜马兴瑞倒了，袁家军为何没倒？｜社长的&quot;鲁学&quot;是什么？｜张国清｜陈吉宁｜覃伟中｜王凯｜习仲勋｜习远平</title>
       <guid isPermaLink="false">eNxMxXp0JgE</guid>
