@@ -6,12 +6,30 @@
     <atom:link href="https://koooobeeee.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:02:21 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:50:48 +0800</lastBuildDate>
     <itunes:author>Xuancaor</itunes:author>
     <itunes:summary>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>老梁｜病死猪流入市场的原因｜病死猪之源：污吏、贪官，刁民、穷人……</title>
+      <guid isPermaLink="false">-jZ1CdTTeDg</guid>
+      <pubDate>Thu, 24 Dec 2026 17:30:08 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=-jZ1CdTTeDg</link>
+      <description>完整原声（未摘要、未剪辑）。来源：老梁 https://www.youtube.com/watch?v=-jZ1CdTTeDg
+授权范围：用户自用。
+
+一份跨越千里的猪肉链条，撕开了食品安全最刺眼的伤口。上海澎湃新闻&quot;影子调查队&quot;历时数月追踪：黑龙江巴彦县的病死猪，被猪贩子低价收购，送进哈尔滨呼兰区的定点屠宰场，盖上合格蓝章，一路流向山东临沂、日照的食品厂，最终端上中小学食堂、工厂食堂与超市熟食摊的餐桌。那些浑身红斑、走路僵硬、宰杀时放不出血的病猪，就这样&quot;洗白&quot;成了&quot;合格的肉&quot;。
+老梁层层剥开这条链：从玩忽职守的检疫员，到&quot;有污吏必有贪官&quot;的肥缺任命，再到养殖户、猪贩、屠宰场、加工商每一环的&quot;缺德不缺德&quot;——这不是某一个人的恶，而是一整条利益的共谋。他更提出一个冷峻的判断：跨地区媒体监督&quot;打破地方利益平衡默契&quot;，这样的调查注定是意外，而非常态。
+食品安全不只是监管与良心问题，更是&quot;吃得好、吃得饱、吃得便宜&quot;的不可能三角。当消费者不愿为安全付费，低价就必然向劣质妥协。正是这场关于价格、良知与生存的无解困局。
+成为此频道的会员即可获享以下福利：https://www.youtube.com/channel/UCr_F4Y9iboUKlg_ZPm4jkVQ/join</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/-jZ1CdTTeDg.mp3" length="72189980" type="audio/mpeg"/>
+      <itunes:duration>00:56:54</itunes:duration>
+      <itunes:author>老梁</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>鲁社长直播简报｜人工智能投资机会与风险｜2027年AI投资的机会与风险｜中美AI机器人，谁更离不开谁？｜DI财经相对论｜美股｜投资｜形机器人｜具身智能｜OpenAI ｜Anthropic</title>
       <guid isPermaLink="false">jNjjHaqyBP8</guid>
