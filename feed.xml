@@ -6,7 +6,7 @@
     <atom:link href="https://koooobeeee.github.io/my-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:02:09 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:03:53 +0800</lastBuildDate>
     <itunes:author>Xuancaor</itunes:author>
     <itunes:summary>个人自用：经授权的 YouTube 频道新视频的完整原声音频（不摘要、不配音、不剪辑）。节目标题格式：博主名｜简约概括｜原标题。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -517,6 +517,28 @@ https://www.youtube.com/@zrzjpl
       <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/4sh5aGKAu3Y.mp3" length="37415228" type="audio/mpeg"/>
       <itunes:duration>00:25:55</itunes:duration>
       <itunes:author>老梁</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>中国经济的“DAMILK”模型；栗战书和陈希家族的衰落；中国当代最牛保姆；复盘张又侠和马兴瑞案件真相；福建纪委书记魏晓奎落马和中交窝案的真相；2026年的十大政经事件；低利率时代的资产配置方案；</title>
+      <guid isPermaLink="false">DOuBkgXIsJE</guid>
+      <pubDate>Sun, 27 Dec 2026 18:43:05 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=DOuBkgXIsJE</link>
+      <description>完整原声（未摘要、未剪辑）。来源：政经鲁社长 https://www.youtube.com/watch?v=DOuBkgXIsJE
+授权范围：用户自用。
+
+以下是跟鲁社长频道相关的各种链接：
+1.本频道会员的福利、加入会员和支付方式的指导视频：https://youtu.be/0RYVur7ohnw
+2.加入电报群的办法：请在加入会员七天后，联系telegram上添加会员验证机器人：@ZJPLVerifyBot，并按照提示操作。如果多次联系不上，请联系小助手电报@zrzjpls
+3.加入本频道会员链接：youtube.com/@zrzjpl/join
+4.身在中国大陆没有海外支付方式的朋友，可订阅Patreon,享受跟油管会员一样的权利，具体链接：  https://www.patreon.com/zrzjpl
+5.投稿信箱（咨询勿扰）：zrzjpl@gmail.com
+6.推特（x平台）：政经鲁社长 @xzzzjpl
+7.代充小助手电报：@xdcxzs</description>
+      <enclosure url="https://github.com/Koooobeeee/my-podcast/releases/download/audio/DOuBkgXIsJE.mp3" length="208239548" type="audio/mpeg"/>
+      <itunes:duration>02:48:50</itunes:duration>
+      <itunes:author>政经鲁社长</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
